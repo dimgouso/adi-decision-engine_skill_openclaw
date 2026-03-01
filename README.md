@@ -200,9 +200,17 @@ Suggested positioning:
 - cite the repository when you use the OpenClaw skill packaging
 - cite `adi-decision` separately when you need to reference the underlying decision engine implementation
 
-## Publish Readiness
+## Publish Status
 
-This repository is intentionally not published yet. A local readiness checklist is available in [docs/publish_checklist.md](docs/publish_checklist.md).
+This repository is now published on GitHub:
+
+- GitHub: [dimgouso/adi-decision-engine_skill_openclaw](https://github.com/dimgouso/adi-decision-engine_skill_openclaw)
+
+The OpenClaw bundle has also been published to ClawHub as:
+
+- `adi-decision-engine@0.1.0`
+
+At the time of this update, ClawHub reports the skill as temporarily hidden while its security scan is pending. A local readiness and publication log is available in [docs/publish_checklist.md](docs/publish_checklist.md).
 
 ## License
 

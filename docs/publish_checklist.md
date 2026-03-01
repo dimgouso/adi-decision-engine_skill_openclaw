@@ -1,6 +1,6 @@
 # Publish Checklist
 
-This repository is prepared for publication, but not yet published.
+This repository has now been published to GitHub and submitted to ClawHub.
 
 ## Branding and presentation
 
@@ -29,14 +29,19 @@ This repository is prepared for publication, but not yet published.
 - [x] Final GitHub repository URL confirmed and written everywhere
 - [ ] Optional release badges updated once CI/release pipeline exists
 
-## Pre-publish tasks
+## Publication log
 
-- [ ] Replace placeholder repository URL in `README.md` and `CITATION.cff` if needed
-- [ ] Optionally add a CI workflow for script smoke tests
-- [x] CI workflow for script smoke tests is already included
-- [ ] Optionally run ClawHub validation locally before first publish
-- [ ] Optionally initialize local git history if this directory will become the final repo root
+- [x] GitHub repository created: `dimgouso/adi-decision-engine_skill_openclaw`
+- [x] `main` branch pushed to GitHub
+- [x] Working branch `codex/adi-decision-engine` pushed to GitHub
+- [x] ClawHub CLI installed locally
+- [x] ClawHub publish submitted for `adi-decision-engine@0.1.0`
+- [x] ClawHub account authentication verified as `dimgouso`
+- [ ] ClawHub security scan to complete so the published skill becomes visible in inspect/search
 
-## Publish hold
+## Current state
 
-Current status: intentionally not published to GitHub or ClawHub yet.
+Current status:
+
+- GitHub: published and publicly reachable
+- ClawHub: published submission accepted, but temporarily hidden while the platform completes its security scan
