@@ -2,6 +2,10 @@
   "options": [
     {
       "name": "Candidate A",
+      "metadata": {
+        "location": "Athens",
+        "work_authorization": "eligible"
+      },
       "values": [
         {
           "criterion_name": "skill_fit",
@@ -23,6 +27,10 @@
     },
     {
       "name": "Candidate B",
+      "metadata": {
+        "location": "Berlin",
+        "work_authorization": "eligible"
+      },
       "values": [
         {
           "criterion_name": "skill_fit",
@@ -44,6 +52,10 @@
     },
     {
       "name": "Candidate C",
+      "metadata": {
+        "location": "Athens",
+        "work_authorization": "eligible"
+      },
       "values": [
         {
           "criterion_name": "skill_fit",
@@ -69,22 +81,26 @@
     {
       "name": "skill_fit",
       "weight": 0.35,
-      "direction": "benefit"
+      "direction": "benefit",
+      "description": "Alignment with core platform engineering skill requirements."
     },
     {
       "name": "communication",
       "weight": 0.2,
-      "direction": "benefit"
+      "direction": "benefit",
+      "description": "Clarity of communication across technical and cross-functional contexts."
     },
     {
       "name": "delivery_risk",
       "weight": 0.25,
-      "direction": "cost"
+      "direction": "cost",
+      "description": "Estimated execution risk based on evidence from prior work and interviews."
     },
     {
       "name": "salary_expectation",
       "weight": 0.2,
-      "direction": "cost"
+      "direction": "cost",
+      "description": "Expected annual compensation in EUR."
     }
   ],
   "constraints": [

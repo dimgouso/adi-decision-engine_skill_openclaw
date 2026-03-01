@@ -2,6 +2,9 @@
   "options": [
     {
       "name": "Method A",
+      "metadata": {
+        "family": "deep_model"
+      },
       "values": [
         {
           "criterion_name": "accuracy",
@@ -23,6 +26,9 @@
     },
     {
       "name": "Method B",
+      "metadata": {
+        "family": "interpretable_baseline"
+      },
       "values": [
         {
           "criterion_name": "accuracy",
@@ -44,6 +50,9 @@
     },
     {
       "name": "Method C",
+      "metadata": {
+        "family": "hybrid"
+      },
       "values": [
         {
           "criterion_name": "accuracy",
@@ -69,22 +78,26 @@
     {
       "name": "accuracy",
       "weight": 0.35,
-      "direction": "benefit"
+      "direction": "benefit",
+      "description": "Held-out predictive performance."
     },
     {
       "name": "cost",
       "weight": 0.2,
-      "direction": "cost"
+      "direction": "cost",
+      "description": "Estimated project cost in EUR."
     },
     {
       "name": "complexity",
       "weight": 0.15,
-      "direction": "cost"
+      "direction": "cost",
+      "description": "Implementation and maintenance complexity."
     },
     {
       "name": "interpretability",
       "weight": 0.3,
-      "direction": "benefit"
+      "direction": "benefit",
+      "description": "How easy it is to explain model behavior to stakeholders."
     }
   ],
   "policy_name": "exploratory",

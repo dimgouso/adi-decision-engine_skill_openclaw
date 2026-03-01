@@ -101,3 +101,21 @@ These are too ambiguous to score consistently.
 - Use explicit units where possible.
 - Make every criterion direction obvious.
 - Use weights that reflect real tradeoff importance rather than equal defaults unless equality is intentional.
+
+## Recommended authoring pattern
+
+For polished decision requests:
+
+1. Name options in business language, not internal shorthand.
+2. Use criteria that can be measured or at least scored consistently.
+3. Add `description` to each criterion when the metric is domain-specific.
+4. Attach `confidence` or `evidence` when the quality of information is uneven across options.
+5. Use `context` to explain the decision frame, not to hide missing structure.
+
+## Strong request checklist
+
+- At least 2 options are present.
+- Every option has values for every important criterion.
+- Every criterion has both a weight and a direction.
+- Constraints reflect real policy limits rather than preferences already captured in weights.
+- The chosen policy matches the actual decision posture.

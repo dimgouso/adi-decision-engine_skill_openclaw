@@ -26,7 +26,7 @@ This repository is prepared for publication, but not yet published.
 - [x] `LICENSE` present
 - [x] `CITATION.cff` present
 - [x] Suggested GitHub topics listed in `docs/github_topics.txt`
-- [ ] Final GitHub repository URL confirmed and written everywhere
+- [x] Final GitHub repository URL confirmed and written everywhere
 - [ ] Optional release badges updated once CI/release pipeline exists
 
 ## Pre-publish tasks

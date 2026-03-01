@@ -2,6 +2,10 @@
   "options": [
     {
       "name": "Supplier A",
+      "metadata": {
+        "region": "EU",
+        "compliance": "ISO 13485"
+      },
       "values": [
         {
           "criterion_name": "quality",
@@ -31,6 +35,10 @@
     },
     {
       "name": "Supplier B",
+      "metadata": {
+        "region": "US",
+        "compliance": "ISO 9001"
+      },
       "values": [
         {
           "criterion_name": "quality",
@@ -53,6 +61,10 @@
     },
     {
       "name": "Supplier C",
+      "metadata": {
+        "region": "EU",
+        "compliance": "ISO 13485"
+      },
       "values": [
         {
           "criterion_name": "quality",
@@ -78,22 +90,26 @@
     {
       "name": "quality",
       "weight": 0.35,
-      "direction": "benefit"
+      "direction": "benefit",
+      "description": "Independent quality score from audit and acceptance records."
     },
     {
       "name": "cost",
       "weight": 0.3,
-      "direction": "cost"
+      "direction": "cost",
+      "description": "Total quoted contract cost in EUR."
     },
     {
       "name": "lead_time_days",
       "weight": 0.2,
-      "direction": "cost"
+      "direction": "cost",
+      "description": "Days from purchase order to first compliant delivery."
     },
     {
       "name": "support_score",
       "weight": 0.15,
-      "direction": "benefit"
+      "direction": "benefit",
+      "description": "Operational support responsiveness and issue handling."
     }
   ],
   "constraints": [
