@@ -1,0 +1,10 @@
+openclaw
+decision-intelligence
+mcda
+decision-support
+weighted-scoring
+tradeoff-analysis
+option-ranking
+explainable-ai
+agent-tooling
+procurement

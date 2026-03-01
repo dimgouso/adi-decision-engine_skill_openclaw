@@ -1,0 +1,100 @@
+{
+  "options": [
+    {
+      "name": "Candidate A",
+      "values": [
+        {
+          "criterion_name": "skill_fit",
+          "value": 9.1
+        },
+        {
+          "criterion_name": "communication",
+          "value": 8.4
+        },
+        {
+          "criterion_name": "delivery_risk",
+          "value": 3.2
+        },
+        {
+          "criterion_name": "salary_expectation",
+          "value": 128000
+        }
+      ]
+    },
+    {
+      "name": "Candidate B",
+      "values": [
+        {
+          "criterion_name": "skill_fit",
+          "value": 8.3
+        },
+        {
+          "criterion_name": "communication",
+          "value": 9.0
+        },
+        {
+          "criterion_name": "delivery_risk",
+          "value": 2.4
+        },
+        {
+          "criterion_name": "salary_expectation",
+          "value": 138000
+        }
+      ]
+    },
+    {
+      "name": "Candidate C",
+      "values": [
+        {
+          "criterion_name": "skill_fit",
+          "value": 8.8,
+          "confidence": 0.76
+        },
+        {
+          "criterion_name": "communication",
+          "value": 7.5
+        },
+        {
+          "criterion_name": "delivery_risk",
+          "value": 4.0
+        },
+        {
+          "criterion_name": "salary_expectation",
+          "value": 119000
+        }
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "name": "skill_fit",
+      "weight": 0.35,
+      "direction": "benefit"
+    },
+    {
+      "name": "communication",
+      "weight": 0.2,
+      "direction": "benefit"
+    },
+    {
+      "name": "delivery_risk",
+      "weight": 0.25,
+      "direction": "cost"
+    },
+    {
+      "name": "salary_expectation",
+      "weight": 0.2,
+      "direction": "cost"
+    }
+  ],
+  "constraints": [
+    {
+      "constraint_type": "max_value",
+      "criterion_name": "salary_expectation",
+      "threshold": 140000,
+      "hard": true
+    }
+  ],
+  "policy_name": "risk_averse",
+  "context": "Rank final candidates for a senior platform engineering role."
+}

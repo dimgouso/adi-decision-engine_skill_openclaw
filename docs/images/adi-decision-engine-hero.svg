@@ -1,0 +1,29 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="675" rx="40" fill="#F3F8F5"/>
+  <rect x="44" y="44" width="1112" height="587" rx="30" fill="url(#bg)"/>
+  <rect x="96" y="120" width="388" height="380" rx="28" fill="#0F172A" fill-opacity="0.18"/>
+  <rect x="104" y="128" width="372" height="364" rx="24" fill="#112D28"/>
+  <text x="128" y="176" fill="#EAF4EE" font-family="Georgia, serif" font-size="38" font-weight="700">ADI Decision Engine</text>
+  <text x="128" y="214" fill="#D6E6DE" font-family="Verdana, sans-serif" font-size="18">Turn tradeoff-heavy prompts into structured, auditable rankings.</text>
+  <path d="M136 279H432" stroke="#7AC9A7" stroke-width="12" stroke-linecap="round"/>
+  <path d="M136 337H404" stroke="#F6F9F7" stroke-width="12" stroke-linecap="round"/>
+  <path d="M136 395H362" stroke="#F2C14E" stroke-width="12" stroke-linecap="round"/>
+  <path d="M136 453H314" stroke="#E07A5F" stroke-width="12" stroke-linecap="round"/>
+  <rect x="542" y="120" width="560" height="380" rx="28" fill="#F8FBF9"/>
+  <path d="M610 421L610 207" stroke="#B7C7C0" stroke-width="6" stroke-linecap="round"/>
+  <path d="M610 421H1030" stroke="#B7C7C0" stroke-width="6" stroke-linecap="round"/>
+  <path d="M634 390C685 360 729 292 785 270C841 247 884 287 948 220C971 196 996 177 1030 162" stroke="#0B6E4F" stroke-width="14" stroke-linecap="round"/>
+  <path d="M635 352C695 327 745 333 790 358C847 389 905 397 981 347" stroke="#E07A5F" stroke-width="11" stroke-linecap="round" opacity="0.92"/>
+  <circle cx="948" cy="185" r="64" fill="#0B6E4F"/>
+  <path d="M948 143V227" stroke="#F6F9F7" stroke-width="12" stroke-linecap="round"/>
+  <path d="M906 185H990" stroke="#F6F9F7" stroke-width="12" stroke-linecap="round"/>
+  <rect x="96" y="539" width="1004" height="28" rx="14" fill="#DDE9E3"/>
+  <rect x="96" y="539" width="646" height="28" rx="14" fill="#0B6E4F"/>
+  <text x="96" y="599" fill="#EEF5F1" font-family="Verdana, sans-serif" font-size="20">OpenClaw skill bundle · structured decision support · explainable AI · weighted scoring · procurement · route planning · hiring</text>
+  <defs>
+    <linearGradient id="bg" x1="44" y1="44" x2="1156" y2="631" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#113A33"/>
+      <stop offset="1" stop-color="#0B6E4F"/>
+    </linearGradient>
+  </defs>
+</svg>

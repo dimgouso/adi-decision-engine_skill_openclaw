@@ -1,0 +1,100 @@
+{
+  "options": [
+    {
+      "name": "Metro + Walk",
+      "values": [
+        {
+          "criterion_name": "travel_time_min",
+          "value": 42
+        },
+        {
+          "criterion_name": "cost",
+          "value": 3.2
+        },
+        {
+          "criterion_name": "walking_min",
+          "value": 14
+        },
+        {
+          "criterion_name": "transfers",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "name": "Direct Bus",
+      "values": [
+        {
+          "criterion_name": "travel_time_min",
+          "value": 55
+        },
+        {
+          "criterion_name": "cost",
+          "value": 1.6
+        },
+        {
+          "criterion_name": "walking_min",
+          "value": 6
+        },
+        {
+          "criterion_name": "transfers",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "Ride Hail",
+      "values": [
+        {
+          "criterion_name": "travel_time_min",
+          "value": 28,
+          "confidence": 0.72
+        },
+        {
+          "criterion_name": "cost",
+          "value": 18.5
+        },
+        {
+          "criterion_name": "walking_min",
+          "value": 2
+        },
+        {
+          "criterion_name": "transfers",
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "name": "travel_time_min",
+      "weight": 0.4,
+      "direction": "cost"
+    },
+    {
+      "name": "cost",
+      "weight": 0.2,
+      "direction": "cost"
+    },
+    {
+      "name": "walking_min",
+      "weight": 0.25,
+      "direction": "cost"
+    },
+    {
+      "name": "transfers",
+      "weight": 0.15,
+      "direction": "cost"
+    }
+  ],
+  "constraints": [
+    {
+      "constraint_type": "max_value",
+      "criterion_name": "walking_min",
+      "threshold": 15,
+      "hard": true
+    }
+  ],
+  "policy_name": "balanced",
+  "context": "Choose a route to the airport while keeping walking manageable."
+}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it using the metadata below."
+title: "ADI Decision Engine"
+type: software
+version: "0.1.0"
+date-released: 2026-03-01
+license: "MIT"
+authors:
+  - family-names: "dimgouso"
+repository-code: "https://github.com/dimgouso/adi-decision-engine_skill_openclaw"
+url: "https://github.com/dimgouso/adi-decision-engine_skill_openclaw"
+abstract: "An OpenClaw skill bundle for structured multi-criteria decision analysis that turns tradeoff problems into ranked, auditable recommendations with confidence and explanation."
+keywords:
+  - "openclaw"
+  - "decision intelligence"
+  - "multi-criteria decision analysis"
+  - "mcda"
+  - "decision support"
+  - "weighted scoring"
+  - "option ranking"
+  - "explainable ai"
+  - "tradeoff analysis"
+  - "agent tooling"
